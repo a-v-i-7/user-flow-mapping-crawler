@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+dist/
+build/
+.venv/
+venv/
+.pytest_cache/
+
+# Environment
+.env
+.env.local
+.env.production
+!.env.example
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# SQLite databases (crawl artifacts)
+*.db
+*.db-shm
+*.db-wal
+
+# Crawl output files
+outputs/
+*-output.json
+*-output-*.json
+
+# Test/debug crawl outputs
+books-*.json
+flipkart-output.json
+verify-books-*.json
+thread-smoke-*.json
+
+# Site-specific config files (keep config.json as example)
+config-*.json
+
+# Case study working files
+case-study-sites.txt
+
+# Node (ui/)
+node_modules/
+ui/dist/
+
+# Lock files are kept (uv.lock) for reproducibility

@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "crawler-mvp"
+version = "0.1.0"
+description = "Web crawler and flow extractor MVP"
+requires-python = ">=3.11"
+dependencies = [
+    "playwright>=1.50.0",
+    "python-dotenv>=1.0.1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.0",
+]
+
+[project.scripts]
+crawl = "crawler.cli:main"
+crawl-session-api = "crawler.session_api:main"
+
+[tool.setuptools]
+packages = ["crawler"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
